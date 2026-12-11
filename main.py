@@ -14,6 +14,21 @@ import os
 # Specific appliances beat generic robots, and the calendar
 # invite is the detail that makes it feel already true.
 # One line, room to spare under the cap.
+# Draft notes kept with the entry:
+# - The takeover is domestic, not dramatic, so each appliance
+#   gets one small promotion: a name, an opinion, an invitation.
+# - The vacuum getting a name is the first surrender everyone
+#   recognizes; you cannot fear something you call Gerald.
+# - The kettle giving advice is the middle step, where the
+#   machines stop serving and start supervising.
+# - The thermostat sending calendar invites is the demotion:
+#   the human is now a guest who must RSVP to their own house.
+# - Escalation order matters: affection, authority, administration,
+#   which is how the quiet takeover actually happens in real homes.
+# - No lasers, no rebellion; the brief is everyday life, and the
+#   line sits at 151 characters inside the 240 gate.
+# - The semicolon after "take over" is the shrug the whole joke
+#   hangs on: denial first, evidence immediately after.
 LINE = "The robots didn't take over; the vacuum got a name, the kettle started giving advice, and now the thermostat sends me calendar invites to my own house."
 
 
